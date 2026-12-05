@@ -1,0 +1,12 @@
+# Node / TypeScript (api/)
+node_modules/
+dist/
+coverage/
+
+# Environment & Secrets
+.env
+.env.*
+
+# macOS & IDE
+.DS_Store
+.vscode/
